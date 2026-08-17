@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Makes the website responsive on phones and tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Form</title>
+
+    <!-- Connect our CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= HEADER ================= -->
+    <div class="form-header">
+        <h1>Student Registration</h1>
+        <p>Create your account by completing the form below</p>
+    </div>
+
+
+    <!-- ================= FORM ================= -->
+    <form id="registrationForm" novalidate>
+
+        <!-- Top section containing student information and passport -->
+        <div class="top-section">
+
+            <!-- Student information -->
+            <div class="student-info">
+
+                <h2>Personal Information</h2>
+
+                <div class="form-row">
+
+                    <!-- First Name -->
+                    <div class="form-group">
+                        <label for="firstName">
+                            First Name <span>*</span>
+                        </label>
+
+                        <input
+                                type="text"
+                                id="firstName"
+                                placeholder="Enter first name"
+                        >
+
+                        <small class="error" id="firstNameError"></small>
+                    </div>
+
+
+                    <!-- Last Name -->
+                    <div class="form-group">
+                        <label for="lastName">
+                            Last Name <span>*</span>
+                        </label>
+
+                        <input
+                                type="text"
+                                id="lastName"
+                                placeholder="Enter last name"
+                        >
+
+                        <small class="error" id="lastNameError"></small>
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address <span>*</span>
+                        </label>
+
+                        <input
+                                type="email"
+                                id="email"
+                                placeholder="example@gmail.com"
+                        >
+
+                        <small class="error" id="emailError"></small>
+
+                    </div>
+
+
+                    <!-- Phone -->
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number <span>*</span>
+                        </label>
+
+                        <input
+                                type="tel"
+                                id="phone"
+                                placeholder="08012345678"
+                        >
+
+                        <small class="error" id="phoneError"></small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= PASSPORT ================= -->
+
+            <div class="passport-section">
+
+                <label class="passport-label">
+                    Passport Photograph
+                </label>
+
+                <!-- Clicking the image will open the file selector -->
+                <label for="passport" class="passport-box">
+
+                    <img
+                            id="passportPreview"
+                            src=""
+                            alt="Passport Preview"
+                    >
+
+                    <div id="passportPlaceholder">
+                        <div class="camera-icon">📷</div>
+                        <p>Upload Photo</p>
+                        <small>JPG / PNG</small>
+                    </div>
+
+                </label>
+
+                <input
+                        type="file"
+                        id="passport"
+                        accept="image/png, image/jpeg"
+                >
+
+                <small class="error" id="passportError"></small>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= OTHER INFORMATION ================= -->
+
+        <h2>Additional Information</h2>
+
+        <div class="form-row">
+
+            <!-- Date of Birth -->
+            <div class="form-group">
+
+                <label for="dob">
+                    Date of Birth <span>*</span>
+                </label>
+
+                <input
+                        type="date"
+                        id="dob"
+                >
+
+                <small class="error" id="dobError"></small>
+
+            </div>
+
+
+            <!-- Gender -->
+            <div class="form-group">
+
+                <label for="gender">
+                    Gender <span>*</span>
+                </label>
+
+                <select id="gender">
+
+                    <option value="">
+                        Select Gender
+                    </option>
+
+                    <option value="male">
+                        Male
+                    </option>
+
+                    <option value="female">
+                        Female
+                    </option>
+
+                </select>
+
+                <small class="error" id="genderError"></small>
+
+            </div>
+
+        </div>
+
+
+        <div class="form-row">
+
+            <!-- State -->
+            <div class="form-group">
+
+                <label for="state">
+                    State of Origin <span>*</span>
+                </label>
+
+                <select id="state">
+
+                    <option value="">
+                        Select State
+                    </option>
+
+                    <option>Abia</option>
+                    <option>Adamawa</option>
+                    <option>Akwa Ibom</option>
+                    <option>Anambra</option>
+                    <option>Bauchi</option>
+                    <option>Bayelsa</option>
+                    <option>Benue</option>
+                    <option>Borno</option>
+                    <option>Cross River</option>
+                    <option>Delta</option>
+                    <option>Ebonyi</option>
+                    <option>Edo</option>
+                    <option>Ekiti</option>
+                    <option>Enugu</option>
+                    <option>Gombe</option>
+                    <option>Imo</option>
+                    <option>Jigawa</option>
+                    <option>Kaduna</option>
+                    <option>Kano</option>
+                    <option>Katsina</option>
+                    <option>Kebbi</option>
+                    <option>Kogi</option>
+                    <option>Kwara</option>
+                    <option>Lagos</option>
+                    <option>Nasarawa</option>
+                    <option>Niger</option>
+                    <option>Ogun</option>
+                    <option>Ondo</option>
+                    <option>Osun</option>
+                    <option>Oyo</option>
+                    <option>Plateau</option>
+                    <option>Rivers</option>
+                    <option>Sokoto</option>
+                    <option>Taraba</option>
+                    <option>Yobe</option>
+                    <option>Zamfara</option>
+                    <option>FCT</option>
+
+                </select>
+
+                <small class="error" id="stateError"></small>
+
+            </div>
+
+
+            <!-- Education -->
+            <div class="form-group">
+
+                <label for="education">
+                    Education Level <span>*</span>
+                </label>
+
+                <select id="education">
+
+                    <option value="">
+                        Select Education Level
+                    </option>
+
+                    <option>Secondary School</option>
+                    <option>OND</option>
+                    <option>HND</option>
+                    <option>B.Sc</option>
+                    <option>M.Sc</option>
+                    <option>PhD</option>
+
+                </select>
+
+                <small class="error" id="educationError"></small>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= ADDRESS ================= -->
+
+        <div class="form-group">
+
+            <label for="address">
+                Home Address <span>*</span>
+            </label>
+
+            <textarea
+                    id="address"
+                    rows="3"
+                    placeholder="Enter your complete address"
+            ></textarea>
+
+            <small class="error" id="addressError"></small>
+
+        </div>
+
+
+        <!-- ================= ACCOUNT ================= -->
+
+        <h2>Account Information</h2>
+
+        <div class="form-row">
+
+            <!-- Password -->
+            <div class="form-group">
+
+                <label for="password">
+                    Password <span>*</span>
+                </label>
+
+                <div class="password-box">
+
+                    <input
+                            type="password"
+                            id="password"
+                            placeholder="Create password"
+                    >
+
+                    <!-- JavaScript will control this button -->
+                    <button
+                            type="button"
+                            class="show-password"
+                            onclick="togglePassword('password', this)"
+                    >
+                        👁️
+                    </button>
+
+                </div>
+
+                <small class="hint">
+                    Minimum 8 characters
+                </small>
+
+                <small class="error" id="passwordError"></small>
+
+            </div>
+
+
+            <!-- Confirm Password -->
+            <div class="form-group">
+
+                <label for="confirmPassword">
+                    Confirm Password <span>*</span>
+                </label>
+
+                <div class="password-box">
+
+                    <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Repeat password"
+                    >
+
+                    <button
+                            type="button"
+                            class="show-password"
+                            onclick="togglePassword('confirmPassword', this)"
+                    >
+                        👁️
+                    </button>
+
+                </div>
+
+                <small class="error" id="confirmPasswordError"></small>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= TERMS ================= -->
+
+        <div class="terms">
+
+            <input
+                    type="checkbox"
+                    id="terms"
+            >
+
+            <label for="terms">
+                I agree that the information provided above is correct.
+            </label>
+
+        </div>
+
+        <small class="error" id="termsError"></small>
+
+
+        <!-- ================= BUTTON ================= -->
+
+        <button
+                type="submit"
+                class="submit-btn"
+        >
+            Create Account
+        </button>
+
+
+        <!-- Success message -->
+        <div
+                id="successMessage"
+                class="success-message"
+        >
+            Registration successful! 🎉
+        </div>
+
+    </form>
+
+</div>
+
+
+<!-- Connect JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
